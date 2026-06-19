@@ -1,0 +1,8 @@
+ctest_images.npy
+ctest_labels.npy
+ctrain_images.npy
+ctrain_labels.npy
+LetterClassification.rar
+data/
+log /
+cmnist/
